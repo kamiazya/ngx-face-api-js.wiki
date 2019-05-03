@@ -1,5 +1,3 @@
-# NgxFaceApiJs
-
 Angular directives for face detection and face recognition in the browser. It is a wrapper for face-api.js, so it is not dependent on the browser implementation.
 
 ## Demo
