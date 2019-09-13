@@ -40,6 +40,20 @@ export class AppModule { }
 
 The default value of `modelUrl` is `https://raw.githubusercontent.com/justadudewhohacks/face-api.js/master/weights`.
 
+### What's `modelUrl`?
+
+ngx-face-api-js uses [face-api.js](https://github.com/justadudewhohacks/face-api.js) internally.
+
+modelUrl needs to specify the path to load the learned model for face recognition in the face-api.js specification.
+
+There are two ways to prepare a model.
+
+- Download the following file and host it with your image files in your project. https://github.com/justadudewhohacks/face-api.js/tree/master/weights
+- Use a file hosted on `raw.githubusercontent.com`.
+
+It is recommended to specify 'https://raw.githubusercontent.com/justadudewhohacks/face-api.js/master/weights' for modelUrl because the second method is simple.
+
+
 ## 3. Add overlay Styles file
 
 ```sass
